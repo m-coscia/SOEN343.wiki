@@ -8,3 +8,16 @@
 * For next meeting:
   - completion of context diagram
   - review of grading rubric
+
+##  February 15 
+
+* Action items: 
+  - read through the phase 2 document 
+  - system architecture discussion
+  - separation of use cases 
+
+* For Next meeting: 
+  - start class diagram 
+  - research MVC model 
+  - post + write out all use cases 
+
